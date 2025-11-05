@@ -1,0 +1,185 @@
+[
+  {
+    "title": "Rajčatová polévka",
+    "category": "Polévka",
+    "time": 25,
+    "portions": 4,
+    "ingredients": [
+      "2 lžíce olivového oleje",
+      "1 ks cibule",
+      "2 ks česneku",
+      "800 g rajčat",
+      "500 ml zeleninového vývaru",
+      "1 lžička soli",
+      "1 lžička pepře",
+      "1 hrst bylinek"
+    ],
+    "instructions": [
+      "Na oleji osmahněte najemno nasekanou cibuli do zlatova.",
+      "Přidejte nasekaný česnek a krátce restujte (30 s).",
+      "Přidejte nakrájená rajčata (čerstvá nebo konzervovaná) a vývar, povařte 12–15 minut.",
+      "Polévku rozmixujte dohladka, podle chuti osolte a opepřete.",
+      "Podávejte s čerstvým pečivem nebo krutony."
+    ],
+    "imageUrl": "https://bestrecepty.cz/wp-content/uploads/2021/10/FB_IMG_1634762715085-1-1.jpg"
+  },
+  {
+    "title": "Bramborový salát",
+    "category": "Salát",
+    "time": 60,
+    "portions": 6,
+    "ingredients": [
+      "1 kg brambor",
+      "4 ks vejce",
+      "3 ks mrkve",
+      "2 ks kyselé okurky",
+      "1 ks cibule",
+      "200 g majonézy",
+      "2 lžíce hořčice",
+      "1 lžička soli",
+      "1 lžička pepře"
+    ],
+    "instructions": [
+      "Uvařte brambory ve slupce do měkka, nechte vychladnout a oloupejte.",
+      "Nakrájejte brambory na kostičky a smíchejte s nakrájenou cibulkou, okurkami a vejci.",
+      "Přidejte majonézu, hořčici a dochuťte solí a pepřem.",
+      "Nechte před podáváním vychladit alespoň 1 hodinu, aby se chutě propojily."
+    ],
+    "imageUrl": "https://bestrecepty.cz/wp-content/uploads/2020/12/image-50-1024x701-1.png"
+  },
+  {
+    "title": "Špagety carbonara",
+    "category": "Těstoviny",
+    "time": 20,
+    "portions": 2,
+    "ingredients": [
+      "200 g špaget",
+      "100 g pancetty",
+      "2 ks vejce",
+      "50 g parmazánu",
+      "1 lžička pepře",
+      "1 lžička soli"
+    ],
+    "instructions": [
+      "Uvařte špagety v osolené vodě al dente.",
+      "Na pánvi osmahněte na kostičky nakrájenou slaninu nebo pancettu do křupava.",
+      "V misce smíchejte vejce se strouhaným parmazánem a trochou pepře.",
+      "Slabě přimíchejte hotové špagety na pánvi k slanině a stáhněte z ohně.",
+      "Rychle vmíchejte vaječnou směs tak, aby vzniklá omáčka byla krémová (nevařit vejce)."
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Espaguetis_carbonara.jpg"
+  },
+  {
+    "title": "Jablečný koláč",
+    "category": "Dezert",
+    "time": 75,
+    "portions": 8,
+    "ingredients": [
+      "300 g hladké mouky",
+      "200 g másla",
+      "100 g cukru",
+      "1 ks vejce",
+      "6 ks jablek",
+      "2 lžičky skořice",
+      "0,5 lžičky soli"
+    ],
+    "instructions": [
+      "Připravte těsto z hladké mouky, másla, cukru a vajíčka, nechte krátce odležet.",
+      "Oloupejte a nakrájejte jablka, promíchejte s cukrem a skořicí.",
+      "Těsto rozválejte, vložte do formy, naplňte jablky a přiklopte vrškem nebo mřížkou.",
+      "Pečte při 180 °C 40–50 minut dozlatova a nechte vychladnout před podáváním."
+    ]
+  },
+  {
+    "title": "Houbový krém",
+    "category": "Polévka",
+    "time": 30,
+    "portions": 4,
+    "ingredients": [
+      "500 g žampionů",
+      "1 ks cibule",
+      "2 ks česneku",
+      "500 ml vývaru",
+      "100 ml smetany ke šlehání",
+      "1 lžíce másla",
+      "1 lžička soli",
+      "1 lžička pepře"
+    ],
+    "instructions": [
+      "Na másle osmahněte cibuli a česnek do měkka.",
+      "Přidejte nakrájené žampiony a restujte cca 5 minut.",
+      "Přilijte vývar, přiveďte k varu a vařte 10 minut.",
+      "Rozmixujte dohladka, vmíchejte smetanu, dochuťte solí a pepřem.",
+      "Podávejte s čerstvou petrželkou."
+    ]
+  },
+  {
+    "title": "Řecký salát",
+    "category": "Salát",
+    "time": 15,
+    "portions": 2,
+    "ingredients": [
+      "2 ks rajčata",
+      "0,5 ks okurky",
+      "0,5 ks zelené papriky",
+      "50 g sýra feta",
+      "10 ks oliv",
+      "2 lžíce olivového oleje",
+      "1 lžíce červeného vinného octa",
+      "1 lžička soli",
+      "1 lžička pepře",
+      "1 lžička oregana"
+    ],
+    "instructions": [
+      "Rajčata, okurku a papriku nakrájejte na kousky.",
+      "Smíchejte s olivami a fetou.",
+      "Pokapejte olejem a octem, posypte oreganem, dochuťte solí a pepřem.",
+      "Podávejte ihned."
+    ]
+    },
+  {
+    "title": "Špagety Bolognese",
+    "category": "Těstoviny",
+    "time": 40,
+    "portions": 4,
+    "ingredients": [
+      "400 g mletého hovězího masa",
+      "300 g špaget",
+      "1 ks cibule",
+      "2 ks česneku",
+      "400 g krájených rajčat",
+      "2 lžíce rajčatového protlaku",
+      "1 lžička oregana",
+      "1 lžička soli",
+      "1 lžička pepře",
+      "1 lžíce olivového oleje"
+    ],
+    "instructions": [
+      "Na oleji osmahněte cibuli a česnek.",
+      "Přidejte maso, opečte dohněda.",
+      "Vmíchejte protlak, rajčata, oregano, osolte a opepřete.",
+      "Vařte cca 20 minut.",
+      "Mezitím uvařte špagety al dente.",
+      "Smíchejte se špagetami a podávejte."
+    ]
+  },
+  {
+    "title": "Panna Cotta s jahodami",
+    "category": "Dezert",
+    "time": 20,
+    "portions": 4,
+    "ingredients": [
+      "500 ml smetany ke šlehání",
+      "50 g cukru",
+      "1 ks vanilkového lusku",
+      "3 ks želatinových plátků",
+      "200 g jahod"
+    ],
+    "instructions": [
+      "Smetanu, cukr a vanilkový lusk přiveďte k jemnému varu.",
+      "Želatinové plátky namočte v chladné vodě, poté rozpusťte ve smetaně.",
+      "Nalijte do formiček a nechte ztuhnout v lednici alespoň 2 hodiny.",
+      "Podávejte s čerstvými jahodami."
+    ]
+  }
+]
